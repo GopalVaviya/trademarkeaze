@@ -14,7 +14,7 @@ const customIcon = new L.Icon({
   shadowSize: [41, 41],
 });
 
-const OFFICE_LOCATION = { lat: 21.170240, lng: 72.831062 };
+const OFFICE_LOCATION = { lat: 21.198638331754488, lng: 72.8744896817791 };
 
 const isSecureContext = typeof window !== 'undefined' && 
   (window.location.protocol === 'https:' || 
