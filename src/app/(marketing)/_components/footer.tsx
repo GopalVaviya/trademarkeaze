@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Instagram, Phone, Mail, MapPinHouse, ChevronRight, ArrowUpRight } from 'lucide-react';
+import { Instagram, Linkedin, Phone, Mail, MapPinHouse, ChevronRight, ArrowUpRight } from 'lucide-react';
 import Image from "next/image";
 
 const Footer = () => {
@@ -45,6 +45,16 @@ const Footer = () => {
               >
                 <span className="text-white/70 group-hover:text-orange-300 transition-colors duration-300">
                 <Instagram size={20} />
+                </span>
+              </a>
+              <a
+                href="https://www.linkedin.com/company/trademarkeaze/"
+                className="group flex items-center justify-center w-10 h-10 rounded-full bg-blue-800/50 backdrop-blur-sm border border-white/10 hover:bg-orange-300/20 hover:border-orange-300/30 transition-all duration-300"
+                aria-label="Linkedin"
+                target="_blank"
+              >
+                <span className="text-white/70 group-hover:text-orange-300 transition-colors duration-300">
+                <Linkedin  size={20} />
                 </span>
               </a>
               <a
@@ -106,7 +116,7 @@ const Footer = () => {
               {[
                 "Trademark Services",
                 "ISO Registration",
-                "CE Marking",
+                "CE Cer
                 "Logo Copyright",
                 "GMP",
               ].map((service, i) => (

@@ -144,16 +144,6 @@ const Services = () => {
       description: "Achieve international quality standards with our expert ISO registration and compliance services." 
     },
     { 
-      icon: BookCheck, 
-      title: "CE Marking", 
-      description: "Indicates that a product meets European Union (EU) safety, health, and environmental protection standards." 
-    },
-    { 
-      icon: HandCoins, 
-      title: "GMP", 
-      description: "A system that ensures products are consistently made and controlled to meet quality standards, especially in pharmaceuticals, food, and cosmetics." 
-    },
-    { 
       icon: FilePlus, 
       title: "FSSAI Registration", 
       description: "Get your food business compliant with FSSAI standards quickly and hassle-free." 
@@ -167,7 +157,17 @@ const Services = () => {
       icon: BadgeCheck, 
       title: "MSME Registration", 
       description: "Register your micro, small, or medium enterprise to access government benefits and schemes." 
-    }
+    },
+    { 
+      icon: BookCheck, 
+      title: "CE Marking", 
+      description: "Indicates that a product meets European Union (EU) safety, health, and environmental protection standards." 
+    },
+    { 
+      icon: HandCoins, 
+      title: "GMP", 
+      description: "A system that ensures products are consistently made and controlled to meet quality standards, especially in pharmaceuticals, food, and cosmetics." 
+    },
   ];
   
 

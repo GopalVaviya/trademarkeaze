@@ -114,7 +114,7 @@ const About = () => {
             {[
               {
                 name: "Rupen Desai",
-                role: "Trademark Attorney",
+                role: "CEO",
                 bio: "Over 3 years of experience in intellectual property law and trademark registration.",
                 imgUrl: "/rupen.jpg",
                 delay: 600

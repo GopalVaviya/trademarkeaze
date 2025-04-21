@@ -117,7 +117,7 @@ const Map = () => {
                   <p className="text-sm text-gray-600">315, POLARIS MALL, CANAL BRTS ROAD, SURAT, GUJARAT - 395010</p>
                   <div className="mt-2 pt-2 border-t border-gray-100">
                     <a 
-                      href={`https://www.google.com/maps/dir/?api=1&destination=${OFFICE_LOCATION.lat},${OFFICE_LOCATION.lng}`}
+                      href={`https://maps.app.goo.gl/5iz5zKxnGtsufM417`}
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-xs text-orange-500 hover:text-orange-600 transition-colors"

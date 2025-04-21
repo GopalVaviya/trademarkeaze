@@ -97,9 +97,9 @@ const Heroes = () => {
                 <div className="grid grid-cols-1 sm:grid-cols-2 gap-5 mt-8">
                   {[
                     { icon: <CheckCircle2 className="w-5 h-5" />, text: "Expert Trademark Services" },
-                    { icon: <CheckCircle2 className="w-5 h-5" />, text: "ISO Certificate" },
+                    { icon: <CheckCircle2 className="w-5 h-5" />, text: "Copyright Registration" },
                     { icon: <CheckCircle2 className="w-5 h-5" />, text: "Design Registration" },
-                    { icon: <CheckCircle2 className="w-5 h-5" />, text: "24/7 Support" }
+                    { icon: <CheckCircle2 className="w-5 h-5" />, text: "ISO Registration" }
                   ].map((feature, index) => (
                     <div 
                       key={index}
