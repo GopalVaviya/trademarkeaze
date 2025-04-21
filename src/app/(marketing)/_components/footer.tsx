@@ -4,7 +4,7 @@ import Image from "next/image";
 
 const Footer = () => {
   return (
-    <footer className="relative bg-gradient-to-br from-blue-950 via-blue-900 to-blue-950 text-blue-50 pt-16 lg:pt-24 pb-8 px-6 md:px-12 lg:px-20 overflow-hidden">
+    <div role="contentinfo" className="relative bg-gradient-to-br from-blue-950 via-blue-900 to-blue-950 text-blue-50 pt-16 lg:pt-24 pb-8 px-6 md:px-12 lg:px-20 overflow-hidden">
       <div className="absolute inset-0 pointer-events-none">
         <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] bg-[length:32px_32px] opacity-[0.04]"></div>
         <div className="absolute -top-[300px] -right-[300px] w-[600px] h-[600px] bg-orange-300/5 rounded-full blur-[180px]"></div>
@@ -193,7 +193,7 @@ const Footer = () => {
           </div>
         </div>
       </div>
-    </footer>
+    </div>
   );
 }
 
