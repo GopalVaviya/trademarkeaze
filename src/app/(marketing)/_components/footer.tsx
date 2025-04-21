@@ -116,7 +116,7 @@ const Footer = () => {
               {[
                 "Trademark Services",
                 "ISO Registration",
-                "CE Cer
+                "CE Certification",
                 "Logo Copyright",
                 "GMP",
               ].map((service, i) => (
