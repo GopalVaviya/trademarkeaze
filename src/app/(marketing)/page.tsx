@@ -1,4 +1,5 @@
 import Heroes from "./_components/heroes";
+import OurClient from "./_components/our-client";
 import Process from "./_components/process";
 
 const Home = () => {
@@ -6,6 +7,7 @@ const Home = () => {
     <div className="mt-10">
       <Heroes />
       <Process />
+      <OurClient />
     </div>
   );
 }
