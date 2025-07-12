@@ -41,8 +41,8 @@ const OurClient = () => {
             <span className="text-orange-500 font-medium tracking-wider uppercase text-xs sm:text-sm">Our Clients</span>
             <div className="h-[1px] w-5 bg-orange-400/50"></div>
           </div>
-          
-          <motion.h2 
+
+          <motion.h2
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.6 }}
@@ -53,7 +53,7 @@ const OurClient = () => {
               <span className="absolute -bottom-1 left-0 w-full h-2 bg-orange-300/20 rounded-full"></span>
             </span>
           </motion.h2>
-          
+
           <motion.p
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -65,22 +65,12 @@ const OurClient = () => {
         </div>
 
         {/* Responsive client logo grid with hover effects */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8">
+        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8 cursor-pointer">
           {clientImages.map((image, index) => (
-            <motion.div
+            <div
               key={index}
-              initial={{ opacity: 0, y: 20 }}
-              animate={{ opacity: 1, y: 0 }}
-              transition={{ duration: 0.5, delay: index * 0.1 }}
-              className="group relative bg-white rounded-lg shadow-md hover:shadow-xl p-4 transition-all duration-500 hover:-translate-y-1"
+              className="relative bg-white rounded-lg shadow-md hover:shadow-xl p-4 transition-all duration-300 hover:-translate-y-1 overflow-hidden"
             >
-              {/* Background effects */}
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-50/10 via-transparent to-orange-50/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-100/20 to-orange-100/20 opacity-0 group-hover:opacity-100 blur-sm transition-opacity duration-500 -z-10"></div>
-              
-              {/* Shimmer effect */}
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
-              
               {/* Logo container */}
               <div className="relative w-full h-32 flex items-center justify-center">
                 <Image
@@ -88,12 +78,13 @@ const OurClient = () => {
                   alt={`Client ${index + 1}`}
                   fill
                   sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 33vw"
-                  className="object-contain p-2 transition-transform duration-500 group-hover:scale-110"
+                  className="object-contain p-2 transition-transform duration-300 hover:scale-105"
                 />
               </div>
-            </motion.div>
+            </div>
           ))}
         </div>
+
       </div>
     </section>
   );

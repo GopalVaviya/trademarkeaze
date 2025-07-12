@@ -227,7 +227,7 @@ const Contact = () => {
                   title: "Visit Us",
                   detail: "315, Polaris Mall, Canal BRTS Road, Surat",
                   cta: "Get directions",
-                  href: `https://www.google.com/maps/dir/?api=1&destination=21.170240,72.831062`
+                  href: `https://maps.app.goo.gl/TrMkMboqrHpQm6eo7`
                 }
               ].map((item, i) => (
                 <div 

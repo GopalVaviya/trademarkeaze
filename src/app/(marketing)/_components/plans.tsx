@@ -36,9 +36,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: false },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: false },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: false },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: false },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: false },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: false },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: false },
       ],
       highlight: false,
     },
@@ -52,9 +52,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: true },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: true },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: true },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: false },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: true },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: true },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: false },
       ],
       highlight: true,
     },
@@ -68,9 +68,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: true },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: true },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: true },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: true },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: true },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: true },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: true },
       ],
       highlight: false,
     },
@@ -85,9 +85,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: false },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: false },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: false },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: false },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: false },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: false },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: false },
       ],
       highlight: false,
     },
@@ -101,9 +101,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: true },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: true },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: true },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: false },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: true },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: true },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: false },
       ],
       highlight: true,
     },
@@ -117,9 +117,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: true },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: true },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: true },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: true },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: true },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: true },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: true },
       ],
       highlight: false,
     },
@@ -134,9 +134,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: false },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: false },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: false },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: false },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: false },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: false },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: false },
       ],
       highlight: false,
     },
@@ -150,9 +150,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: true },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: true },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: true },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: false },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: true },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: true },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: false },
       ],
       highlight: true,
     },
@@ -166,9 +166,9 @@ const allPlans: AllPlans = {
         { name: 'TM Filing', included: true },
         { name: 'TM Tracing', included: true },
         { name: 'Application Update', included: true },
-        { name: 'Backdate Process', worth:"WORTH 2000/-", included: true },
-        { name: 'Objection Reply', worth:"WORTH 3000/-", included: true },
-        { name: 'All Hearing', worth:"WORTH 4500/-", included: true },
+        { name: 'Backdate Process', worth: "WORTH 2000/-", included: true },
+        { name: 'Objection Reply', worth: "WORTH 3000/-", included: true },
+        { name: 'All Hearing', worth: "WORTH 4500/-", included: true },
       ],
       highlight: false,
     },
@@ -183,7 +183,7 @@ const Plans = () => {
   const planLabels: Record<PlanCategory, string> = {
     proprietorship: 'Proprietorship',
     privateLimited: 'Private Ltd/Ngo/Trust/Public Limited',
-    partnership: 'Proprietorship/llp',
+    partnership: 'partnershil/llp',
   };
 
   // Simulate loading
@@ -263,13 +263,13 @@ const Plans = () => {
             `}
           >
             {/* Shine effect */}
-            <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-1000">
-              <div className="absolute inset-[-100%] w-[400%] h-[200%] bg-gradient-to-r from-transparent via-[#e1af7e]/10 to-transparent group-hover:animate-shine"></div>
+            <div className="absolute inset-0 opacity-0 group-hover:opacity-100 transition-opacity duration-1000 pointer-events-none">
+              <div className="absolute inset-[-100%] w-[400%] h-[200%] bg-gradient-to-r from-transparent via-[#e1af7e]/10 to-transparent group-hover:animate-shine pointer-events-none"></div>
             </div>
-            
+
             {/* Background effects */}
-            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#e1af7e]/[0.03] to-transparent opacity-0 transition-opacity duration-500"></div>
-            <div className="absolute -inset-0.5 bg-gradient-to-r from-[#e1af7e]/30 to-[#e1af7e]/30 opacity-0 blur-2xl transition-opacity duration-500 -z-10"></div>
+            <div className="absolute inset-0 bg-gradient-to-b from-transparent via-[#e1af7e]/[0.03] to-transparent opacity-0 transition-opacity duration-500 pointer-events-none"></div>
+            <div className="absolute -inset-0.5 bg-gradient-to-r from-[#e1af7e]/30 to-[#e1af7e]/30 opacity-0 blur-2xl transition-opacity duration-500 -z-10 pointer-events-none"></div>
 
             {plan.highlight && (
               <motion.span
@@ -290,7 +290,7 @@ const Plans = () => {
               </motion.span>
             )}
 
-            <motion.h3 
+            <motion.h3
               className="text-xl font-bold mb-3"
               initial={{ opacity: 0 }}
               animate={{ opacity: 1 }}
@@ -299,7 +299,7 @@ const Plans = () => {
               {plan.name}
             </motion.h3>
 
-            <motion.div 
+            <motion.div
               className="text-4xl font-extrabold mb-4 text-[#e1af7e]"
               initial={{ opacity: 0, scale: 0.8 }}
               animate={{ opacity: 1, scale: 1 }}
@@ -341,7 +341,7 @@ const Plans = () => {
                     {feature.name}
                   </span>
                   {feature.worth && (
-                    <motion.button 
+                    <motion.button
                       className="bg-[#e1af7e] text-[#0b1a2d] text-xs px-2 py-0.5 rounded hover:bg-[#e1af7e]/90 transition-colors duration-300"
                       whileHover={{ scale: 1.05 }}
                       whileTap={{ scale: 0.95 }}
@@ -352,6 +352,19 @@ const Plans = () => {
                 </motion.li>
               ))}
             </ul>
+            {/* More Details Button */}
+            <button
+              onClick={() => {
+                const message = `I would like to buy your ${planLabels[selectedType]} in ${plan.name} plan`;
+                const url = `https://wa.me/919978880704?text=${encodeURIComponent(message)}`;
+                window.open(url, '_blank');
+              }}
+
+              className="cursor-pointer mt-6 inline-block w-full bg-[#e1af7e] text-[#0b1a2d] font-semibold py-2 rounded-lg shadow hover:bg-[#c98c4a] transition-colors duration-300"
+              type="button"
+            >
+              More Details
+            </button>
           </motion.div>
         ))}
       </div>

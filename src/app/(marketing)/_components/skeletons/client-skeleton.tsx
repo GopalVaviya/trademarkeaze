@@ -31,19 +31,12 @@ const ClientSkeleton = () => {
           {[...Array(12)].map((_, index) => (
             <div
               key={index}
-              className="bg-white rounded-lg shadow-md p-4 group relative overflow-hidden backdrop-blur-sm"
+              className="bg-white rounded-lg shadow-md p-4 relative overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
             >
-              {/* Shimmer effect */}
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-white/30 to-transparent -translate-x-full animate-[shimmer_2s_infinite]"></div>
-              
               {/* Logo placeholder */}
               <div className="relative h-32 flex items-center justify-center">
                 <Skeleton className="w-full h-24 rounded-md bg-blue-100/50" />
               </div>
-
-              {/* Decorative elements */}
-              <div className="absolute inset-0 bg-gradient-to-br from-blue-50/10 via-transparent to-orange-50/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
-              <div className="absolute -inset-0.5 bg-gradient-to-r from-blue-100/20 to-orange-100/20 opacity-0 group-hover:opacity-100 blur-sm transition-opacity duration-500 -z-10"></div>
             </div>
           ))}
         </div>
