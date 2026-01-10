@@ -9,8 +9,8 @@ const OurClient = () => {
   const [isMounted, setIsMounted] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
-  // Client images array from 1 to 12
-  const clientImages = Array.from({ length: 12 }, (_, i) => `/client/client${i + 1}.jpeg`);
+  // Client images array from 1 to 20
+  const clientImages = Array.from({ length: 20 }, (_, i) => `/client/client${i + 1}.jpeg`);
 
   useEffect(() => {
     setIsMounted(true);
@@ -65,7 +65,7 @@ const OurClient = () => {
         </div>
 
         {/* Responsive client logo grid with hover effects */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8 cursor-pointer">
+        <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-6 justify-center">
           {clientImages.map((image, index) => (
             <div
               key={index}
