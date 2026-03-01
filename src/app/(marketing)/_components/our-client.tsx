@@ -2,15 +2,19 @@
 
 import { useEffect, useState } from "react";
 import Image from "next/image";
-import { motion } from "framer-motion";
 import ClientSkeleton from "./skeletons/client-skeleton";
 
 const OurClient = () => {
   const [isMounted, setIsMounted] = useState(false);
   const [isLoading, setIsLoading] = useState(true);
 
-  // Client images array from 1 to 20
-  const clientImages = Array.from({ length: 20 }, (_, i) => `/client/client${i + 1}.jpeg`);
+  const clientImages = Array.from(
+    { length: 20 },
+    (_, i) => `/client/client${i + 1}.jpeg`
+  );
+
+  // duplicate for infinite effect
+  const duplicatedImages = [...clientImages, ...clientImages];
 
   useEffect(() => {
     setIsMounted(true);
@@ -26,63 +30,37 @@ const OurClient = () => {
 
   return (
     <section className="py-16 md:py-24 px-6 md:px-12 lg:px-20 overflow-hidden bg-gradient-to-br from-blue-50 via-blue-50 to-white">
-      {/* Background decorations */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] bg-[length:32px_32px] opacity-[0.03]"></div>
-        <div className="absolute -top-[300px] -right-[300px] w-[600px] h-[600px] bg-orange-300/5 rounded-full blur-[180px]"></div>
-        <div className="absolute -bottom-[300px] -left-[300px] w-[600px] h-[600px] bg-blue-500/5 rounded-full blur-[180px]"></div>
-      </div>
-
-      <div className="max-w-7xl mx-auto relative">
-        {/* Section header with gradient underline */}
-        <div className="text-center mb-12 md:mb-16">
-          <div className="inline-flex items-center gap-3 mb-5 bg-white/50 backdrop-blur-sm px-4 py-2 rounded-full shadow-sm">
-            <div className="h-[1px] w-5 bg-orange-400/50"></div>
-            <span className="text-orange-500 font-medium tracking-wider uppercase text-xs sm:text-sm">Our Clients</span>
-            <div className="h-[1px] w-5 bg-orange-400/50"></div>
-          </div>
-
-          <motion.h2
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6 }}
-            className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-950 mb-4 relative"
-          >
-            Trusted by <span className="text-orange-400 relative inline-block">
-              Leading Brands
-              <span className="absolute -bottom-1 left-0 w-full h-2 bg-orange-300/20 rounded-full"></span>
-            </span>
-          </motion.h2>
-
-          <motion.p
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.6, delay: 0.2 }}
-            className="text-base sm:text-lg text-gray-600 max-w-3xl mx-auto leading-relaxed"
-          >
-            We take pride in serving businesses of all sizes, from startups to established enterprises.
-          </motion.p>
+      <div className="max-w-7xl mx-auto">
+        
+        {/* Header */}
+        <div className="text-center mb-14">
+          <h2 className="text-3xl md:text-4xl lg:text-5xl font-bold text-blue-950">
+            Trusted by <span className="text-orange-400">Leading Brands</span>
+          </h2>
+          <p className="text-gray-600 mt-4 max-w-2xl mx-auto">
+            We proudly collaborate with startups and enterprises worldwide.
+          </p>
         </div>
 
-        {/* Responsive client logo grid with hover effects */}
-        <div className="grid grid-cols-[repeat(auto-fit,minmax(220px,1fr))] gap-6 justify-center">
-          {clientImages.map((image, index) => (
-            <div
-              key={index}
-              className="relative bg-white rounded-lg shadow-md hover:shadow-xl p-4 transition-all duration-300 hover:-translate-y-1 overflow-hidden"
-            >
-              {/* Logo container */}
-              <div className="relative w-full h-32 flex items-center justify-center">
-                <Image
-                  src={image}
-                  alt={`Client ${index + 1}`}
-                  fill
-                  sizes="(max-width: 640px) 100vw, (max-width: 768px) 50vw, 33vw"
-                  className="object-contain p-2 transition-transform duration-300 hover:scale-105"
-                />
+        {/* Infinite Slider */}
+        <div className="relative overflow-hidden">
+          <div className="flex w-max animate-scroll hover:[animation-play-state:paused]">
+            {duplicatedImages.map((image, index) => (
+              <div
+                key={index}
+                className="flex-shrink-0 w-[160px] sm:w-[180px] md:w-[220px] mx-4 bg-white rounded-lg shadow-md p-4"
+              >
+                <div className="relative h-24 md:h-28">
+                  <Image
+                    src={image}
+                    alt={`Client ${index + 1}`}
+                    fill
+                    className="object-contain"
+                  />
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
 
       </div>

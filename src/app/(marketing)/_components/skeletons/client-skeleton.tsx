@@ -3,43 +3,30 @@ import Skeleton from "../../_components/ui/skeleton";
 const ClientSkeleton = () => {
   return (
     <section className="py-16 md:py-24 px-6 md:px-12 lg:px-20 overflow-hidden bg-gradient-to-br from-blue-50 via-blue-50 to-white">
-      {/* Background decorations */}
-      <div className="absolute inset-0 pointer-events-none overflow-hidden">
-        <div className="absolute inset-0 bg-[url('/grid-pattern.svg')] bg-[length:32px_32px] opacity-[0.03]"></div>
-        <div className="absolute -top-[300px] -right-[300px] w-[600px] h-[600px] bg-orange-300/5 rounded-full blur-[180px]"></div>
-        <div className="absolute -bottom-[300px] -left-[300px] w-[600px] h-[600px] bg-blue-500/5 rounded-full blur-[180px]"></div>
-      </div>
+      <div className="max-w-7xl mx-auto">
 
-      <div className="max-w-7xl mx-auto relative">
-        {/* Section header skeleton */}
-        <div className="text-center mb-12 md:mb-16">
-          <div className="inline-flex items-center gap-3 mb-5 bg-white/50 backdrop-blur-sm px-4 py-2 rounded-full shadow-sm">
-            <div className="h-[1px] w-5 bg-orange-400/50"></div>
-            <Skeleton className="h-5 w-32 bg-orange-300/20 rounded-md" />
-            <div className="h-[1px] w-5 bg-orange-400/50"></div>
-          </div>
-          <div className="relative">
-            <Skeleton className="h-12 w-64 mx-auto mb-6 rounded-lg bg-blue-950/10" />
-            <div className="absolute -bottom-1 left-1/3 right-1/3 h-2">
-              <div className="h-full w-full bg-orange-300/10 rounded-full"></div>
-            </div>
-          </div>
+        {/* Header Skeleton */}
+        <div className="text-center mb-14">
+          <Skeleton className="h-10 w-64 mx-auto mb-4 rounded-lg" />
+          <Skeleton className="h-6 w-96 mx-auto rounded-lg" />
         </div>
 
-        {/* Client logo grid skeleton */}
-        <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 lg:grid-cols-6 gap-6 md:gap-8">
-          {[...Array(12)].map((_, index) => (
-            <div
-              key={index}
-              className="bg-white rounded-lg shadow-md p-4 relative overflow-hidden transition-all duration-300 hover:shadow-xl hover:-translate-y-1"
-            >
-              {/* Logo placeholder */}
-              <div className="relative h-32 flex items-center justify-center">
-                <Skeleton className="w-full h-24 rounded-md bg-blue-100/50" />
+        {/* Slider Skeleton */}
+        <div className="relative overflow-hidden">
+          <div className="flex w-max animate-scroll">
+            {[...Array(10)].map((_, index) => (
+              <div
+                key={index}
+                className="flex-shrink-0 w-[160px] sm:w-[180px] md:w-[220px] mx-4 bg-white rounded-lg shadow-md p-4"
+              >
+                <div className="h-24 md:h-28 flex items-center justify-center">
+                  <Skeleton className="w-full h-20 rounded-md" />
+                </div>
               </div>
-            </div>
-          ))}
+            ))}
+          </div>
         </div>
+
       </div>
     </section>
   );

@@ -45,6 +45,7 @@ const Navbar = () => {
     { name: "Contact Us", path: "/contact" },
     { name: "FAQ", path: "/faq" },
     { name: "Plan", path: "/plan" },
+    { name: "Workflow", path: "/workflow" },
   ];
 
   return (
