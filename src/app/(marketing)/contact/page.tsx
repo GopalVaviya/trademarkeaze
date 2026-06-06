@@ -225,9 +225,9 @@ const Contact = () => {
                 {
                   icon: <MapPinHouse className="text-orange-500" size={22} />,
                   title: "Visit Us",
-                  detail: "315, Polaris Mall, Canal BRTS Road, Surat",
+                  detail: "108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat",
                   cta: "Get directions",
-                  href: `https://maps.app.goo.gl/TrMkMboqrHpQm6eo7`
+                  href: `https://maps.app.goo.gl/Yi4ZySCepBLxMo66A`
                 }
               ].map((item, i) => (
                 <div 

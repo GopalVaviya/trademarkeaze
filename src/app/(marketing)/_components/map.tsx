@@ -14,7 +14,7 @@ const customIcon = new L.Icon({
   shadowSize: [41, 41],
 });
 
-const OFFICE_LOCATION = { lat: 21.198638331754488, lng: 72.8744896817791 };
+const OFFICE_LOCATION = { lat: 21.229383, lng: 72.8997803 };
 
 const isSecureContext = typeof window !== 'undefined' && 
   (window.location.protocol === 'https:' || 
@@ -88,7 +88,7 @@ const Map = () => {
           <span className="text-sm font-medium text-blue-950">Our Office Location</span>
         </div>
         <div className="bg-white/90 backdrop-blur-sm py-2 px-4 rounded-full shadow-md border border-gray-100 hidden sm:flex items-center text-sm">
-          <span className="font-medium text-blue-950">315, POLARIS MALL, CANAL BRTS ROAD, SURAT</span>
+          <span className="font-medium text-blue-950">108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat</span>
         </div>
       </div>
       
@@ -114,10 +114,10 @@ const Map = () => {
               <Popup className="custom-popup">
                 <div className="text-center">
                   <h3 className="font-bold text-blue-950">Trademark Office</h3>
-                  <p className="text-sm text-gray-600">315, POLARIS MALL, CANAL BRTS ROAD, SURAT, GUJARAT - 395010</p>
+                  <p className="text-sm text-gray-600">108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat, Gujarat - 395013</p>
                   <div className="mt-2 pt-2 border-t border-gray-100">
                     <a 
-                      href={`https://maps.app.goo.gl/5iz5zKxnGtsufM417`}
+                      href={`https://maps.app.goo.gl/Yi4ZySCepBLxMo66A`}
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-xs text-orange-500 hover:text-orange-600 transition-colors"

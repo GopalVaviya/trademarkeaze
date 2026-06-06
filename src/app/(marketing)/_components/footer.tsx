@@ -149,14 +149,14 @@ const Footer = () => {
                 {
                   icon: <Mail size={18} />,
                   title: "Email Us",
-                  detail: "trademarkeaze@gmail.com",
-                  href: "mailto:trademarkeaze@gmail.com"
+                  detail: "legal@trademarkeaze.in",
+                  href: "mailto:legal@trademarkeaze.in"
                 },
                 {
                   icon: <MapPinHouse size={18} />,
                   title: "Address",
-                  detail: "315, POLARIS MALL, CANAL BRTS ROAD, SURAT, GUJARAT - 395010",
-                  href: "https://www.google.com/maps?q=315+POLARIS+MALL+CANAL+BRTS+ROAD+SURAT+GUJARAT+395010"
+                  detail: "108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat, Gujarat - 395013",
+                  href: "https://maps.app.goo.gl/Yi4ZySCepBLxMo66A"
                 },
               ].map((contact, i) => (
                 <li key={i}>
