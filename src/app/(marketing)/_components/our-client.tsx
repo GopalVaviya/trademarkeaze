@@ -9,7 +9,7 @@ const OurClient = () => {
   const [isLoading, setIsLoading] = useState(true);
 
   const clientImages = Array.from(
-    { length: 20 },
+    { length: 46 },
     (_, i) => `/client/client${i + 1}.jpeg`
   );
 
