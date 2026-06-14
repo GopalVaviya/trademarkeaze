@@ -11,10 +11,26 @@ const ClientSkeleton = () => {
           <Skeleton className="h-6 w-96 mx-auto rounded-lg" />
         </div>
 
-        {/* Slider Skeleton */}
+        {/* Slider Skeleton 1 */}
         <div className="relative overflow-hidden">
           <div className="flex w-max animate-scroll">
-            {[...Array(10)].map((_, index) => (
+            {[...Array(8)].map((_, index) => (
+              <div
+                key={index}
+                className="flex-shrink-0 w-[160px] sm:w-[180px] md:w-[220px] mx-4 bg-white rounded-lg shadow-md p-4"
+              >
+                <div className="h-24 md:h-28 flex items-center justify-center">
+                  <Skeleton className="w-full h-20 rounded-md" />
+                </div>
+              </div>
+            ))}
+          </div>
+        </div>
+
+        {/* Slider Skeleton 2 */}
+        <div className="relative overflow-hidden mt-6">
+          <div className="flex w-max animate-scroll">
+            {[...Array(8)].map((_, index) => (
               <div
                 key={index}
                 className="flex-shrink-0 w-[160px] sm:w-[180px] md:w-[220px] mx-4 bg-white rounded-lg shadow-md p-4"
