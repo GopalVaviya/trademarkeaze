@@ -8,9 +8,9 @@ const font = Poppins({
 });
 
 const Logo = () => {
-  return ( 
+  return (
     <div className="flex items-center gap-x-2">
-      <Image 
+      <Image
         src="/logo.png"
         height="40"
         width="40"
@@ -22,5 +22,5 @@ const Logo = () => {
     </div>
   );
 }
- 
+
 export default Logo;
