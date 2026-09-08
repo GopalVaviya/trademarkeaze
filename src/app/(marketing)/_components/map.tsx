@@ -87,8 +87,8 @@ const Map = () => {
           <div className="h-2 w-2 rounded-full bg-orange-400 animate-pulse mr-2"></div>
           <span className="text-sm font-medium text-blue-950">Our Office Location</span>
         </div>
-        <div className="bg-white/90 backdrop-blur-sm py-2 px-4 rounded-full shadow-md border border-gray-100 hidden sm:flex items-center text-sm">
-          <span className="font-medium text-blue-950">108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat</span>
+        <div className="bg-white/90 backdrop-blur-sm py-2 px-4 rounded-full shadow-md border border-gray-100 hidden sm:flex items-center text-sm max-w-[65%]">
+          <span className="font-medium text-blue-950 truncate" title="MBC- Meridian Business Center, 114, Lajamni Chowk, opposite Opera Business center, Shanti Niketan Society, Mota Varachha, Surat, Gujarat 394101">MBC- Meridian Business Center, 114, Lajamni Chowk, Mota Varachha, Surat</span>
         </div>
       </div>
       
@@ -114,10 +114,10 @@ const Map = () => {
               <Popup className="custom-popup">
                 <div className="text-center">
                   <h3 className="font-bold text-blue-950">Trademark Office</h3>
-                  <p className="text-sm text-gray-600">108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat, Gujarat - 395013</p>
+                  <p className="text-sm text-gray-600">MBC- Meridian Business Center, 114, Lajamni Chowk, opposite Opera Business center, Shanti Niketan Society, Mota Varachha, Surat, Gujarat 394101</p>
                   <div className="mt-2 pt-2 border-t border-gray-100">
                     <a 
-                      href="https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9?g_st=iw"
+                      href="https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9"
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-xs text-orange-500 hover:text-orange-600 transition-colors"

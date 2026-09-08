@@ -225,7 +225,7 @@ const Contact = () => {
                 {
                   icon: <MapPinHouse className="text-orange-500" size={22} />,
                   title: "Visit Us",
-                  detail: "108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat",
+                  detail: "MBC- Meridian Business Center, 114, Lajamni Chowk, opposite Opera Business center, Shanti Niketan Society, Mota Varachha, Surat, Gujarat 394101",
                   cta: "Get directions",
                   href: `https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9`
                 }

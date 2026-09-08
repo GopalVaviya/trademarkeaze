@@ -155,8 +155,8 @@ const Footer = () => {
                 {
                   icon: <MapPinHouse size={18} />,
                   title: "Address",
-                  detail: "108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat, Gujarat - 395013",
-                  href: "https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9?g_st=iw"
+                  detail: "MBC- Meridian Business Center, 114, Lajamni Chowk, opposite Opera Business center, Shanti Niketan Society, Mota Varachha, Surat, Gujarat 394101",
+                  href: "https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9"
                 },
               ].map((contact, i) => (
                 <li key={i}>
