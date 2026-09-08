@@ -14,7 +14,7 @@ const customIcon = new L.Icon({
   shadowSize: [41, 41],
 });
 
-const OFFICE_LOCATION = { lat: 21.229383, lng: 72.8997803 };
+const OFFICE_LOCATION = { lat: 21.2387002, lng: 72.8893472 };
 
 const isSecureContext = typeof window !== 'undefined' && 
   (window.location.protocol === 'https:' || 
@@ -117,7 +117,7 @@ const Map = () => {
                   <p className="text-sm text-gray-600">108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat, Gujarat - 395013</p>
                   <div className="mt-2 pt-2 border-t border-gray-100">
                     <a 
-                      href={`https://maps.app.goo.gl/Yi4ZySCepBLxMo66A`}
+                      href="https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9?g_st=iw"
                       target="_blank" 
                       rel="noopener noreferrer"
                       className="text-xs text-orange-500 hover:text-orange-600 transition-colors"

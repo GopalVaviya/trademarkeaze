@@ -156,7 +156,7 @@ const Footer = () => {
                   icon: <MapPinHouse size={18} />,
                   title: "Address",
                   detail: "108, Times Shoppers, beside AMIRAS HOTEL, Sarthana Jakat Naka, Surat, Gujarat - 395013",
-                  href: "https://maps.app.goo.gl/Yi4ZySCepBLxMo66A"
+                  href: "https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9?g_st=iw"
                 },
               ].map((contact, i) => (
                 <li key={i}>
