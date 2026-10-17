@@ -16,10 +16,10 @@ const customIcon = new L.Icon({
 
 const OFFICE_LOCATION = { lat: 21.2387002, lng: 72.8893472 };
 
-const isSecureContext = typeof window !== 'undefined' && 
-  (window.location.protocol === 'https:' || 
-   window.location.hostname === 'localhost' ||
-   window.location.hostname === '127.0.0.1');
+const isSecureContext = typeof window !== 'undefined' &&
+  (window.location.protocol === 'https:' ||
+    window.location.hostname === 'localhost' ||
+    window.location.hostname === '127.0.0.1');
 
 function SetViewOnLoad({ center }: { center: { lat: number; lng: number } }) {
   const map = useMap();
@@ -50,7 +50,7 @@ const Map = () => {
           (error) => {
             console.debug("Geolocation unavailable:", error.message);
           },
-          { 
+          {
             timeout: 5000,
             maximumAge: 60000,
             enableHighAccuracy: false
@@ -81,7 +81,7 @@ const Map = () => {
       <div className="absolute inset-0 bg-gradient-to-t from-blue-950/10 to-transparent z-10 pointer-events-none"></div>
       <div className="absolute top-0 left-0 w-full h-[2px] bg-gradient-to-r from-transparent via-orange-300/30 to-transparent z-10"></div>
       <div className="absolute -top-[100px] -right-[100px] w-[200px] h-[200px] bg-orange-300/5 rounded-full blur-[80px] z-10 group-hover:opacity-100 opacity-0 transition-opacity duration-500"></div>
-      
+
       <div className="absolute top-4 left-4 right-4 flex items-center justify-between z-20">
         <div className="bg-white/90 backdrop-blur-sm py-2 px-4 rounded-full shadow-md border border-gray-100 hidden sm:flex items-center">
           <div className="h-2 w-2 rounded-full bg-orange-400 animate-pulse mr-2"></div>
@@ -91,34 +91,35 @@ const Map = () => {
           <span className="font-medium text-blue-950 truncate" title="MBC- Meridian Business Center, 114, Lajamni Chowk, opposite Opera Business center, Shanti Niketan Society, Mota Varachha, Surat, Gujarat 394101">MBC- Meridian Business Center, 114, Lajamni Chowk, Mota Varachha, Surat</span>
         </div>
       </div>
-      
+
       <div className="h-[500px] w-full">
         {typeof window !== 'undefined' && (
-          <MapContainer 
+          <MapContainer
             key="map-container"
-            center={OFFICE_LOCATION} 
-            zoom={15} 
+            center={OFFICE_LOCATION}
+            zoom={15}
             style={{ height: "100%", width: "100%" }}
             zoomControl={false}
-            attributionControl={false}
+            attributionControl={true}
             whenReady={handleMapReady}
             ref={(map) => { mapRef.current = map; }}
             className="z-0"
           >
-            <TileLayer 
-              url="https://{s}.basemaps.cartocdn.com/light_all/{z}/{x}/{y}{r}.png"
-              attribution=""
+            <TileLayer
+              url="https://server.arcgisonline.com/ArcGIS/rest/services/World_Street_Map/MapServer/tile/{z}/{y}/{x}"
+              attribution="Tiles &copy; Esri"
+              maxZoom={19}
             />
-            
+
             <Marker position={OFFICE_LOCATION} icon={customIcon}>
               <Popup className="custom-popup">
                 <div className="text-center">
                   <h3 className="font-bold text-blue-950">Trademark Office</h3>
                   <p className="text-sm text-gray-600">MBC- Meridian Business Center, 114, Lajamni Chowk, opposite Opera Business center, Shanti Niketan Society, Mota Varachha, Surat, Gujarat 394101</p>
                   <div className="mt-2 pt-2 border-t border-gray-100">
-                    <a 
+                    <a
                       href="https://maps.app.goo.gl/ELAW6jSzwVrjzv1D9"
-                      target="_blank" 
+                      target="_blank"
                       rel="noopener noreferrer"
                       className="text-xs text-orange-500 hover:text-orange-600 transition-colors"
                     >
@@ -128,10 +129,10 @@ const Map = () => {
                 </div>
               </Popup>
             </Marker>
-            
+
             {userPosition && (
-              <Marker 
-                position={userPosition} 
+              <Marker
+                position={userPosition}
                 icon={new L.Icon({
                   iconUrl: "/images/marker-icon-blue.png",
                   iconSize: [25, 41],
@@ -148,9 +149,9 @@ const Map = () => {
                 </Popup>
               </Marker>
             )}
-            
+
             {mapLoaded && <SetViewOnLoad center={OFFICE_LOCATION} />}
-            
+
             <style jsx global>{`
               .leaflet-popup-content-wrapper {
                 border-radius: 12px;
@@ -164,9 +165,9 @@ const Map = () => {
                 color: #f97316;
               }
               /* Hide attribution completely */
-              .leaflet-control-attribution {
-                display: none !important;
-              }
+              // .leaflet-control-attribution {
+              //   display: none !important;
+              // }
               
               /* Mobile responsive popup styles */
               @media (max-width: 768px) {
@@ -195,9 +196,9 @@ const Map = () => {
           </MapContainer>
         )}
       </div>
-      
+
       <div className="absolute bottom-4 right-4 flex flex-col gap-2 z-20">
-        <button 
+        <button
           onClick={() => {
             try {
               if (mapRef.current) {
@@ -216,7 +217,7 @@ const Map = () => {
           </svg>
         </button>
         {userPosition && (
-          <button 
+          <button
             onClick={() => {
               try {
                 if (userPosition && mapRef.current) {
@@ -235,7 +236,7 @@ const Map = () => {
             </svg>
           </button>
         )}
-        <button 
+        <button
           onClick={() => {
             try {
               if (mapRef.current) {
@@ -253,7 +254,7 @@ const Map = () => {
             <line x1="5" y1="12" x2="19" y2="12"></line>
           </svg>
         </button>
-        <button 
+        <button
           onClick={() => {
             try {
               if (mapRef.current) {
