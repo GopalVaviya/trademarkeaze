@@ -23,7 +23,7 @@ const Map = () => {
           priority
           unoptimized
           sizes="(max-width: 768px) 100vw, 800px"
-          className="object-cover object-center"
+          className="object-cover object-center pointer-events-none select-none"
         />
 
         {/* Top Floating Badges */}
