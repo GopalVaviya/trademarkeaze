@@ -3,8 +3,7 @@
 import { useState } from "react";
 import { Button } from "@/components/ui/button";
 import { Headset, MapPinHouse, Phone, ArrowRight, CheckCircle2, MessageCircle } from "lucide-react";
-import dynamic from "next/dynamic";
-const Map = dynamic(() => import("../_components/map"), { ssr: false });
+import Map from "../_components/map";
 
 interface FormState {
   name: string;
