@@ -70,6 +70,10 @@ export default function CustomCursor() {
         }
         if (ringRef.current) {
           ringRef.current.style.opacity = isOverText ? "0" : "1";
+          ringRef.current.style.borderColor = "#000000";
+          ringRef.current.style.backgroundColor = isHovering
+            ? "rgba(0, 0, 0, 0.2)"
+            : "rgba(0, 0, 0, 0.08)";
         }
       }
     };
@@ -147,15 +151,24 @@ export default function CustomCursor() {
       <div
         ref={dotRef}
         aria-hidden="true"
-        className="fixed top-0 left-0 w-[10px] h-[10px] rounded-full bg-orange-500 pointer-events-none z-[999999] opacity-0 transition-opacity duration-150"
+        className="fixed top-0 left-0 w-[10px] h-[10px] rounded-full pointer-events-none z-[999999] opacity-0 transition-opacity duration-150"
+        style={{
+          backgroundColor: "#000000",
+          boxShadow: "0 0 0 1px rgba(255, 255, 255, 0.4)",
+        }}
       />
 
       {/* Smooth outer round ring */}
       <div
         ref={ringRef}
         aria-hidden="true"
-        className="fixed top-0 left-0 w-9 h-9 rounded-full border-2 border-orange-500/70 bg-orange-500/10 pointer-events-none z-[999998] opacity-0 transition-[opacity,border-color,background-color] duration-150 ease-out"
-        style={{ willChange: "transform" }}
+        className="fixed top-0 left-0 w-9 h-9 rounded-full pointer-events-none z-[999998] opacity-0 transition-[opacity,border-color,background-color] duration-150 ease-out"
+        style={{
+          border: "2px solid #000000",
+          backgroundColor: "rgba(0, 0, 0, 0.08)",
+          boxShadow: "0 0 0 1px rgba(255, 255, 255, 0.25)",
+          willChange: "transform",
+        }}
       />
     </>
   );
