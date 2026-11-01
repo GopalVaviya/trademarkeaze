@@ -135,9 +135,7 @@ const Process = () => {
     }
     
     return () => {
-      if (sectionRef.current) {
-        observer.disconnect();
-      }
+      observer.disconnect();
     };
   }, []);
 
